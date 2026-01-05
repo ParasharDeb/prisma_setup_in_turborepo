@@ -15,5 +15,5 @@ app.post("/signup",async(req,res)=>{
     })
     res.json(user);
 })
-app.listen(3000);
+app.listen(3003);
 
